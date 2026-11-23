@@ -31,6 +31,78 @@ export default function BlogsPage() {
         <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/slider/optimized/happy1.jpg"
+              alt="Woman practising calm breathwork before an ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Breathwork</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Breathwork for Ice Baths: 4 Techniques Every Woman Should Know</h2>
+            <p>
+              Learn four simple breathwork techniques that help women stay calm in an ice bath, from slow exhales to box breathing, with guidance from Rupali Surana at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/ice-bath-breathwork-techniques-for-women">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy7.jpg"
+              alt="Woman getting ready for her first guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>First Ice Bath</span>
+              <span>7 min read</span>
+            </div>
+            <h2>How to Prepare for Your First Ice Bath: A Woman&apos;s Checklist</h2>
+            <p>
+              Your complete guide to preparing for a first guided ice bath: what to wear, what to eat, how to calm nerves and when to speak to your doctor.
+            </p>
+            <Link className="blog-read-more" href="/blogs/how-to-prepare-for-your-first-ice-bath-igatpuri">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy8.jpg"
+              alt="Woman feeling refreshed and energised after a guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Energy and Rest</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Ice Baths, Sleep and Energy: What Women Often Notice</h2>
+            <p>
+              Many women say guided ice baths leave them feeling energised and calmer.
+            </p>
+            <Link className="blog-read-more" href="/blogs/ice-bath-for-better-sleep-and-energy-for-women">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/women1.png"
               alt="A woman pausing for herself before ice bath therapy in Igatpuri"
               fill
