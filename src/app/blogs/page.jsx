@@ -3,8 +3,16 @@ import Link from "next/link";
 import Navbar from "../components/Navbar";
 
 export const metadata = {
-  title: "Blogs | Harmony & Her",
-  description: "Thoughts and practical guidance for women creating a life in harmony.",
+  title: "Women's Wellness Blog: Ice Bath, Breathwork & Harmony | Harmony & Her",
+  description:
+    "Honest reads on ice bath therapy, breathwork, burnout, midlife and women's wellness retreats in Igatpuri near Nashik, Mumbai and Pune, by Rupali Surana at Touchwood Bliss.",
+  alternates: { canonical: "/blogs" },
+  openGraph: {
+    title: "The Harmony Journal | Harmony & Her",
+    description: "Women's wellness blogs by Rupali Surana, Touchwood Bliss, Igatpuri.",
+    url: "/blogs",
+    type: "website",
+  },
 };
 
 export default function BlogsPage() {
@@ -27,6 +35,87 @@ export default function BlogsPage() {
           <p className="blogs-kicker">From the journal</p>
           <h2>Ideas to help you return to yourself.</h2>
         </div>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy5.jpg"
+              alt="Woman in midlife feeling calm after a guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Midlife and Menopause</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Your body changed the rules: cold water therapy for women in midlife and menopause.</h2>
+            <p>
+              Explore how gentle, guided cold water therapy helps women in perimenopause and menopause feel calmer, clearer and more in control.
+            </p>
+            <p>
+              Women-centred wellness with Rupali Surana at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/cold-water-therapy-for-women-in-midlife-and-menopause">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy6.jpg"
+              alt="Mother feeling refreshed after a guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Mothers and Burnout</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Mom burnout is real: how a few minutes in the cold can give busy mothers a reset.</h2>
+            <p>
+              For every mother running on empty, a few guided minutes can become a pause that is only hers.
+            </p>
+            <p>
+              A restorative break near Mumbai, Nashik and Pune.
+            </p>
+            <Link className="blog-read-more" href="/blogs/ice-bath-for-busy-moms-burnout-recovery">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy1.jpg"
+              alt="Women laughing together at a women&apos;s wellness getaway in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Sisterhood and Getaways</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Braver together: why a women&apos;s circle and ice bath getaway is the girls&apos; trip you need.</h2>
+            <p>
+              Discover why women feel braver in a circle and how to plan a meaningful getaway with your people.
+            </p>
+            <p>
+              A women&apos;s wellness getaway near Mumbai and Nashik, at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/womens-circle-ice-bath-getaway-near-mumbai-and-nashik">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
 
         <article className="blog-feature-card">
           <div className="blog-feature-image">
