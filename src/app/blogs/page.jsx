@@ -39,6 +39,61 @@ export default function BlogsPage() {
         <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/slider/optimized/happy3.jpg"
+              alt="Working woman relaxing in nature at a wellness retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Burnout and Recovery</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Burnout reset for working women: a weekend away near Mumbai, Pune and Nashik.</h2>
+            <p>
+              Know the signs of burnout and discover how breathwork, nature and a women&apos;s circle can help you recharge.
+            </p>
+            <p>
+              A restorative weekend with Rupali Surana at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/burnout-reset-for-working-women-near-mumbai-pune-nashik">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy5.jpg"
+              alt="Woman smiling calmly after a guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Safety and Myths</span>
+              <span>6 min read</span>
+            </div>
+            <h2>5 ice bath myths women believe (and what&apos;s actually true).</h2>
+            <p>
+              Is it safe? Do you need to be fit? We bust the most common myths so you can decide with confidence.
+            </p>
+            <p>
+              Guided, women-centred ice baths at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/ice-bath-myths-women-safety-guide">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/slider/optimized/happy5.jpg"
               alt="Woman in midlife feeling calm after a guided ice bath at Touchwood Bliss, Igatpuri"
               fill
