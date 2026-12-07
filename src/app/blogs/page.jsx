@@ -39,6 +39,33 @@ export default function BlogsPage() {
         <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/slider/optimized/happy2.jpg"
+              alt="Bride-to-be and friends at a bridal wellness retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Bridal Wellness</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Bridal wellness retreats: a new way to celebrate the journey before the wedding.</h2>
+            <p>
+              Why brides are choosing calm, connection and a women&apos;s circle over a loud pre-wedding party.
+            </p>
+            <p>
+              A bridal group getaway near Mumbai, at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/bridal-wellness-retreats-before-wedding">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/slider/optimized/happy3.jpg"
               alt="Working woman relaxing in nature at a wellness retreat in Igatpuri"
               fill
