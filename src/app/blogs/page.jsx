@@ -36,7 +36,7 @@ export default function BlogsPage() {
           <h2>Ideas to help you return to yourself.</h2>
         </div>
 
-        <article className="blog-feature-card">
+                <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
               src="/images/slider/optimized/happy2.jpg"
@@ -58,6 +58,33 @@ export default function BlogsPage() {
               A bridal group getaway near Mumbai, at Touchwood Bliss, Igatpuri.
             </p>
             <Link className="blog-read-more" href="/blogs/bridal-wellness-retreats-before-wedding">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
+              src="/images/slider/optimized/happy7.jpg"
+              alt="Women sharing a warm moment at a sisterhood retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Sisterhood</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Sisterhood experiences: why women are choosing group retreats over traditional getaways.</h2>
+            <p>
+              Less planning, more connection. Discover why women-only group getaways are rising.
+            </p>
+            <p>
+              A ladies getaway near Mumbai, Pune and Nashik, at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/sisterhood-experiences-womens-group-retreats">
               Read the full story <span aria-hidden="true">&#8594;</span>
             </Link>
           </div>
