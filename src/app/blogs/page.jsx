@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/slider/optimized/happy6.jpg"
+              alt="Mother and daughter practising yoga together at a retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Mothers and Daughters</span>
+              <span>6 min read</span>
+            </div>
+            <h2>A weekend two generations remember: the mother-daughter wellness retreat.</h2>
+            <p>
+              Yoga, meditation and honest conversation that bring mothers and daughters closer.
+            </p>
+            <p>
+              A women&apos;s retreat in Igatpuri at Touchwood Bliss, near Mumbai and Pune.
+            </p>
+            <Link className="blog-read-more" href="/blogs/mother-daughter-wellness-retreat-near-mumbai-pune">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/best3.JPG"
               alt="Women colleagues at a corporate wellness retreat in Igatpuri"
               fill
