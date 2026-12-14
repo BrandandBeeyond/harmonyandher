@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/best3.JPG"
+              alt="Women colleagues at a corporate wellness retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Corporate Wellness</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Corporate wellness retreat for women employees: a planning guide for teams near Mumbai and Pune.</h2>
+            <p>
+              What to include, how to plan it and what to ask before you book a team retreat.
+            </p>
+            <p>
+              A corporate offsite in Igatpuri at Touchwood Bliss.
+            </p>
+            <Link className="blog-read-more" href="/blogs/corporate-wellness-retreat-for-women-employees-near-mumbai-pune">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/slider/optimized/happy8.jpg"
               alt="Women sharing tea and conversation during a group wellness retreat in Igatpuri"
               fill
