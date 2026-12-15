@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/facilitator-certified-1.webp"
+              alt="Framed ice bath facilitator and first aid certificates of Rupali Surana"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Safety and Trust</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Is it safe? Seven questions to ask before booking an ice bath with any facilitator.</h2>
+            <p>
+              Certification, first aid, screening and aftercare: what a trained, women-centred facilitator should offer.
+            </p>
+            <p>
+              A guided ice bath with Rupali Surana at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/how-to-choose-a-safe-certified-ice-bath-facilitator-india">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/meditation-morning-1.webp"
               alt="Woman meditating with eyes closed, practising morning meditation"
               fill
