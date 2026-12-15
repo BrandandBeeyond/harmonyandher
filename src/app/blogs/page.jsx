@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/meditation-morning-1.webp"
+              alt="Woman meditating with eyes closed, practising morning meditation"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Meditation and Mindfulness</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Too busy to meditate? Five simple practices for women who never sit still.</h2>
+            <p>
+              From a two-minute reset to a body scan, simple meditation you can start tomorrow morning.
+            </p>
+            <p>
+              Go deeper at a meditation and yoga retreat at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/morning-meditation-for-busy-women-retreat-near-mumbai-pune">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/slider/optimized/happy6.jpg"
               alt="Mother and daughter practising yoga together at a retreat in Igatpuri"
               fill
