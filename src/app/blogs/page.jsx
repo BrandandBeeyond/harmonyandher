@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/new-year-reset-1.webp"
+              alt="Three women with arms open wide, welcoming a fresh start"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>New Year Reset</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Forget the resolutions: a gentler New Year reset for women in 2027.</h2>
+            <p>
+              One intention word, three tiny habits and a list of what to stop doing.
+            </p>
+            <p>
+              Begin the year with a women&apos;s retreat at Touchwood Bliss, Igatpuri.
+            </p>
+            <Link className="blog-read-more" href="/blogs/new-year-reset-for-women-2027-wellness-retreat-near-mumbai-pune">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/facilitator-certified-1.webp"
               alt="Framed ice bath facilitator and first aid certificates of Rupali Surana"
               fill
