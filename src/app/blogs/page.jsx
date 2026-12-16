@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/day-at-touchwood-1.webp"
+              alt="Woman smiling during a guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Inside the Retreat</span>
+              <span>7 min read</span>
+            </div>
+            <h2>A day at Touchwood Bliss: what a women&apos;s retreat in Igatpuri really looks like.</h2>
+            <p>
+              An hour-by-hour look at breathwork, the optional ice bath, nature and the closing circle.
+            </p>
+            <p>
+              Easy to reach from Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/a-day-at-touchwood-bliss-womens-day-retreat-igatpuri">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/new-year-reset-1.webp"
               alt="Three women with arms open wide, welcoming a fresh start"
               fill
