@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/reset-choice-1.webp"
+              alt="Woman with a calm smile during a guided ice bath at a wellness retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Choosing Your Reset</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Wellness retreat vs spa day vs holiday: which reset is right for you?</h2>
+            <p>
+              A side-by-side comparison and a simple three-question guide to choosing your next break.
+            </p>
+            <p>
+              Women&apos;s retreats at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/wellness-retreat-vs-spa-day-vs-holiday-which-reset-is-right-for-you">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/day-at-touchwood-1.webp"
               alt="Woman smiling during a guided ice bath at Touchwood Bliss, Igatpuri"
               fill
