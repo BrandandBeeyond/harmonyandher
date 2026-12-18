@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/birthday-getaway-1.webp"
+              alt="Group of women smiling together at a celebration retreat in Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Celebrations</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Celebrations: seven meaningful celebration ideas for companies and communities.</h2>
+            <p>
+              A day of breathwork, nature, friendship and an optional ice bath, planned in five simple steps.
+            </p>
+            <p>
+              Celebrate at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/birthday-getaway-for-women-near-mumbai-pune">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/reset-choice-1.webp"
               alt="Woman with a calm smile during a guided ice bath at a wellness retreat in Igatpuri"
               fill
