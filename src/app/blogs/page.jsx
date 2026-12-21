@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/women2.jpeg"
+              alt="Woman breathing calmly with her phone set aside"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Digital Detox</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Digital Detox: seven meaningful celebration ideas for companies and communities.</h2>
+            <p>
+              Seven signs of phone overload, a five-step detox and a weekend reset in the hills.
+            </p>
+            <p>
+              A screen-free retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/digital-detox-weekend-for-women-near-mumbai">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/birthday-getaway-1.webp"
               alt="Group of women smiling together at a celebration retreat in Igatpuri"
               fill
