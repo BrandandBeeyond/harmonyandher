@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/best3.JPG"
+              alt="Woman meditating quietly outdoors, taking a pause from a busy working life"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Women Founders</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Women Founders: seven meaningful celebration ideas for companies and communities.</h2>
+            <p>
+              Why founders burn out quietly, five habits that protect your energy and a one-day reset.
+            </p>
+            <p>
+              A founders' retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/retreat-for-women-founders-and-entrepreneurs">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/women2.jpeg"
               alt="Woman breathing calmly with her phone set aside"
               fill
