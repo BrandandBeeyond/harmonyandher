@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/harmony-retreat/group1.jpg"
+              alt="Women together at a self-love retreat at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Self-Love</span>
+              <span>7 min read</span>
+            </div>
+            <h2>Self-Love: seven meaningful celebration ideas for companies and communities.</h2>
+            <p>
+              Seven everyday ways to practise it, and a retreat built around breathwork, healing and sisterhood.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/self-love-retreat-for-women-igatpuri">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/best3.JPG"
               alt="Woman meditating quietly outdoors, taking a pause from a busy working life"
               fill
