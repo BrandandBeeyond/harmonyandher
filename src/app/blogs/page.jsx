@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/breathwork/breath-guide.webp"
+              alt="Guided breathwork for women at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Breathwork</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Breathwork retreat for women: what really happens in a guided session.</h2>
+            <p>
+              What breathwork is, who it helps and how a guided session feels.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/breathwork-retreat-for-women-near-mumbai">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/slider/optimized/happy2.jpg"
               alt="Rested woman smiling at Touchwood Bliss, Igatpuri"
               fill
