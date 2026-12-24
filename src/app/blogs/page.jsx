@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/ice-bath-steps/pool-hills.webp"
+              alt="Guided ice bath for women at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Ice Bath Guide</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Your first guided ice bath: a step-by-step guide for women.</h2>
+            <p>
+              From breathwork and nerves to calm, with safety notes and a short resort video.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/ice-bath-experience-for-women-igatpuri-step-by-step">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/first-retreat/host-welcome.webp"
               alt="Rupali Surana welcoming women at Touchwood Bliss, Igatpuri"
               fill
