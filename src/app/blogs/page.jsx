@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/first-retreat/host-welcome.webp"
+              alt="Rupali Surana welcoming women at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>First-Timer Guide</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Your first women&apos;s retreat: what to pack and what to expect.</h2>
+            <p>
+              Nerves, packing list and a typical day, explained simply for first-timers.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/first-womens-retreat-what-to-pack-and-expect">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/breathwork/breath-guide.webp"
               alt="Guided breathwork for women at Touchwood Bliss, Igatpuri"
               fill
