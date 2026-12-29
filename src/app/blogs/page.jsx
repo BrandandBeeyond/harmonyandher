@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/yoga-lawn/seated-calm.webp"
+              alt="Woman meditating on a yoga mat at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Morning Yoga</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Morning yoga retreat for women: a gentle day on the lawn in Igatpuri.</h2>
+            <p>
+              Beginner-friendly movement, breath and stillness, near Mumbai, Pune and Nashik.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/morning-yoga-retreat-for-women-near-mumbai">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/ice-emotions/joy-in-ice.webp"
               alt="Smiling woman during a guided ice bath at Touchwood Bliss, Igatpuri"
               fill
