@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/ice-emotions/joy-in-ice.webp"
+              alt="Smiling woman during a guided ice bath at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Cold Water</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Why women feel lighter after an ice bath: the emotional side of cold water.</h2>
+            <p>
+              Pride, clarity and release: what women describe, and why a supported setting matters.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/emotional-benefits-of-ice-bath-for-women">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/ice-bath-steps/pool-hills.webp"
               alt="Guided ice bath for women at Touchwood Bliss, Igatpuri"
               fill
