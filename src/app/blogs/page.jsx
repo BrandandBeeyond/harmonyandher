@@ -39,6 +39,33 @@ export default function BlogsPage() {
                 <article className="blog-feature-card">
           <div className="blog-feature-image">
             <Image
+              src="/images/worth-it/lawn-session.webp"
+              alt="Guided women's session on the lawn at Touchwood Bliss, Igatpuri"
+              fill
+              sizes="(max-width: 400px) 100vw, 32vw"
+            />
+          </div>
+          <div className="blog-feature-copy">
+            <div className="blog-meta">
+              <span>Buyer's Guide</span>
+              <span>6 min read</span>
+            </div>
+            <h2>Is a wellness retreat worth it? Seven honest questions before you book.</h2>
+            <p>
+              What to ask about guides, safety, inclusions and setting before choosing a women&apos;s retreat.
+            </p>
+            <p>
+              A women&apos;s retreat at Touchwood Bliss, Igatpuri, near Mumbai, Pune and Nashik.
+            </p>
+            <Link className="blog-read-more" href="/blogs/is-a-wellness-retreat-worth-it-for-women">
+              Read the full story <span aria-hidden="true">&#8594;</span>
+            </Link>
+          </div>
+        </article>
+
+        <article className="blog-feature-card">
+          <div className="blog-feature-image">
+            <Image
               src="/images/yoga-lawn/seated-calm.webp"
               alt="Woman meditating on a yoga mat at Touchwood Bliss, Igatpuri"
               fill
